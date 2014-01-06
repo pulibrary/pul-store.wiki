@@ -50,7 +50,7 @@ Only the properties related to workflow are discussed here. See the [LAE Descrip
 | `passed_qc?`   | `False`       | `Boolean` | one          |
 | `error_note`   | `nil`         | `String`  | zero-or-one  |
 | `suppress?`    | `False`       | `Boolean` | one          |
-| `state`        | "New"         | `String`   | zero-or-one |
+| `state`        | "New"         | `String`  | zero-or-one  |
 
 #### Folder States
 | Method            | Facet Value            | True when... |
