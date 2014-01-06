@@ -1,4 +1,6 @@
-## Planning, Notes, and other Docs related to the Latin American Ephemera Project
+## Latin American Ephemera Project
+
+Planning, Notes, and other Documents
 
  * LAE Major Software Components
  * LAE Workflow Notes / "States"
