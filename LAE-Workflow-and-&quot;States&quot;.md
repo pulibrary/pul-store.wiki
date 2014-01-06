@@ -3,7 +3,7 @@
 LAE Boxes and Folders require a set of **conditions** to be true in order to to be available online. The values of those conditions determine the implicit **state** of the object. This document describes those conditions and states.
 32101067700821
 
- > ***Implementation note:*** Each object should have a `state` property which returns the label for the current state (for use in a facet). The states themselves are private methods of the object, determined by examining the object's properties.
+ > ***Implementation note:*** Each object should have a `state` property which returns the label for the current state (for use in a facet). The states themselves are private methods of the object, determined by examining the object's properties. We may need to call a setter method in a callback before each save to make the object is indexed appropriately. Some kind of visual progress bar in the administravie view of the object might be a neat way to show what the object needs and what it has.
 
 The workflow that is implied is generally linear, but there is some flexibility. Most notably, more or all of the cataloging may happen before shipping.
 
@@ -23,6 +23,7 @@ Boxes contain folders (one-to-many). Order is not significant. There is a one-to
 | `received_date`      | `nil`         | `DateTime` | zero-or-one |
 | `folders`            | `[]`          | `Folder`   | one-to-many |
 | `error_note`         | `nil`         | `String`   | zero-or-one |
+| `state`              | "New"         | `String`   | zero-or-one |
 
 #### Box States
 | Method            | Facet Value   | True when...                           |
@@ -48,6 +49,7 @@ Only the properties related to workflow are discussed here. See the [LAE Descrip
 | `passed_qc?`   | `False`       | `Boolean` | one          |
 | `error_note`   | `nil`         | `String`  | zero-or-one  |
 | `suppress?`    | `False`       | `Boolean` | one          |
+| `state`        | "New"         | `String`   | zero-or-one |
 
 #### Folder States
 | Method            | Facet Value          | True when... |
