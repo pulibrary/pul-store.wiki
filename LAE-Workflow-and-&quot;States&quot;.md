@@ -1,7 +1,6 @@
 <!-- Raw: https://raw.github.com/wiki/pulibrary/pul-store/LAE-Workflow-and-&quot;States&quot;.md -->
 
 LAE Boxes and Folders require a set of **conditions** to be true in order to to be available online. The values of those conditions determine the implicit **state** of the object. This document describes those conditions and states.
-32101067700821
 
  > ***Implementation note:*** Each object should have a `state` property which returns the label for the current state (for use in a facet). The states themselves are private methods of the object, determined by examining the object's properties. We may need to call a setter method in a callback before each save to make the object is indexed appropriately. Some kind of visual progress bar in the administravie view of the object might be a neat way to show what the object needs and what it has.
 
