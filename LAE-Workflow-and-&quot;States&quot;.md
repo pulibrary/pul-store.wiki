@@ -7,7 +7,16 @@ LAE Boxes and Folders require a set of **conditions** to be true in order to to 
 
 The workflow that is implied is generally linear, but there is some flexibility. Most notably, more or all of the cataloging may happen before shipping.
 
-There are four types of objects with which the project is concerned. Boxes, Folders, and Hard Drives are discusses here. "Page" is pul-store's generic term for an image or set of images that represent a surface (side) of a sheet.
+There are four types of objects with which the project is concerned. Boxes, Folders, Hard Drives, and Pages. The former three are discussed here. "Page" is pul-store's generic term for an image or set of images that represent a surface (side) of a sheet, along with its text, etc.
+
+ * [Boxes](#boxes)
+   * [Box Properties](#box-properties)
+   * [Box States](#box-states)
+ * [Folders](#folders)
+   * [Folder Properties](#folder-properties)
+   * [Folder States](#folder states)
+ * [Hard Drives](#hard-drives)
+   * [Hard Drive Properties](#hard-drive-properties)
 
 ### Boxes
 Boxes contain folders (one-to-many). Order is not significant. There is a one-to-one relationship between a Hard Drive and Box. Boxes can be full, get shipped and received on specific dates, and have a [barcode](Barcode-Checksum-Algorithm). Boxes can have an error, which is implied by the pressence of an error note.
