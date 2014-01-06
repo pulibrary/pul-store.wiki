@@ -1,1 +1,1 @@
- * [Latin American Ephemera ("LAE") Project][Latin-American-Ephemera-Project]
+ * [Latin American Ephemera ("LAE") Project](Latin-American-Ephemera-Project)
