@@ -25,12 +25,12 @@ Boxes contain folders (one-to-many). Order is not significant. There is a one-to
 | `state`              | "New"         | `String`   | zero-or-one |
 
 #### Box States
-| Method            | Facet Value   | True when...                           |
-| ----------------- | ------------- | -------------------------------------- |
-| `#ready_to_ship?` | Ready to Ship | `full? && all(folders.has_prelim_md?)` |
-| `#shipped?`       | Shipped       | `#ready_to_ship? && !shipped_date.nil? && !tracking_number.is_nil?` |
-| `#received?`      | Received      | `#shipped? && !received_date.nil?` |
-| `#error?`         | Error         | `!error_note.is_nil?` |
+| Method            | Facet Value     | True when...                           |
+| ----------------- | --------------- | -------------------------------------- |
+| `#ready_to_ship?` | "Ready to Ship" | `full? && all(folders.has_prelim_md?)` |
+| `#shipped?`       | "Shipped"       | `#ready_to_ship? && !shipped_date.nil? && !tracking_number.is_nil?` |
+| `#received?`      | "Received"      | `#shipped? && !received_date.nil?` |
+| `#error?`         | "Error"         | `!error_note.is_nil?` |
 
 ### Folders
 
@@ -51,14 +51,14 @@ Only the properties related to workflow are discussed here. See the [LAE Descrip
 | `state`        | "New"         | `String`   | zero-or-one |
 
 #### Folder States
-| Method            | Facet Value          | True when... |
-| ----------------- | -------------------- | -------------|
-| `#has_prelim_md?` | Has Prelim. Metadata | !any([barcode.is_nil?, box_barcode.is_nil?, extent.is_nil?, genre.is_nil?]) |
-| `#has_core_md?`   | Has Core Metadata    | [See [LAE Descriptive Elements](LAE-Descriptive-Elements)] for conditions |
-| `#needs_qc?       | Needs QC             | `#has_core_metadata && !pages.empty? && all(pages.valid?)` |
-| `#production?`    | Production           | `all([#needs_qc?, passed_qc?, !suppress?, !#error])` |
-| `#error?`         | Error                | `!error_note.is_nil?` |
-| `#suppress?`      | Suppressed           | `suppress?` |
+| Method            | Facet Value            | True when... |
+| ----------------- | ---------------------- | -------------|
+| `#has_prelim_md?` | "Has Prelim. Metadata" | `!any([barcode.is_nil?, box_barcode.is_nil?, extent.is_nil?, genre.is_nil?]` |
+| `#has_core_md?`   | "Has Core Metadata"    | [See [LAE Descriptive Elements](LAE-Descriptive-Elements)] for conditions |
+| `#needs_qc?       | "Needs QC"             | `#has_core_metadata && !pages.empty? && all(pages.valid?)` |
+| `#production?`    | "Production"           | `all([#needs_qc?, passed_qc?, !suppress?, !#error])` |
+| `#error?`         | "Error"                | `!error_note.is_nil?` |
+| `#suppress?`      | "Suppressed"           | `suppress?` |
 
 ### Hard Drives
 #### Hard Drive Properties
