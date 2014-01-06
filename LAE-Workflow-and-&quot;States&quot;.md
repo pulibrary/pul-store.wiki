@@ -1,2 +1,9 @@
+------------
+Whiteboard from the initial planning meeting:
+
+![Whiteboard from the initial planning meeting](https://raw.github.com/wiki/pulibrary/pul-store/20131217_120538.jpg)
+
+
+
 -----
 [Back to LAE Index](Latin-American-Ephemera-Project)
