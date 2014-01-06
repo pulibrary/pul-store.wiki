@@ -1,20 +1,11 @@
 LAE Boxes and Folders require a set of **conditions** to be true in order to to be available online. The values of those conditions determine the implicit **state** of the object. This document describes those conditions and states.
 32101067700821
 
-  ***Implementation note:*** states are still properties of the object, but their values are determined (perhaps in a callback) by examining the object properties.
+ > ***Implementation note:*** states are still properties of the object, but their values are determined (perhaps in a callback) by examining the object properties.
 
 The workflow that is implied is generally linear, but there is some flexibility. Most notably, more or all of the cataloging may happen before shipping.
 
 There are four types of objects with which the project is concerned:
-
-<!-- MarkdownTOC -->
-- Boxes
-  - Box Properties
-  - Box States
-- Folders
-- Hard Drives
-<!-- /MarkdownTOC -->
-
 ### Boxes
 Boxes contain folders (one-to-many). Order is not significant. There is a one-to-one relationship between a Hard Drive and Box. Boxes can be full, get shipped and received on specific dates, and have a [barcode](Barcode-Checksum-Algorithm).
 
