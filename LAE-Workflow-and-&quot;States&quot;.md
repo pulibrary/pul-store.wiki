@@ -22,7 +22,7 @@ Boxes contain folders (one-to-many). Order is not significant. There is a one-to
 ###Images
 
 ------------
-Whiteboard from the initial planning meeting:
+Whiteboard from the initial planning meeting ([view full size](https://raw.github.com/wiki/pulibrary/pul-store/img/20131217_120538.jpg)):
 
 ![Whiteboard from the initial planning meeting](https://raw.github.com/wiki/pulibrary/pul-store/img/20131217_120538.jpg)
 
