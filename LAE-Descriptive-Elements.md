@@ -10,7 +10,7 @@
 | Alt. Title            | N        | Y          |                  | `dc:alternative` |
 | Date Created (2)      | ***Y***  | N          | ISO 8601         | `dc:created`, Inherited from `Item` |
 | Subject               | ***Y***  | Y          | LAE Vocab        | `dc:subject` |
-| Genre (3)             | ***Y***  | N          | Subset of LC G/F | TBD |
+| Genre (3)             | ***Y***  | N          | Subset of LC G/F | `dc:format` (??) |
 | Geographic (4)        | ***Y***  | Y          | ISO 3166         | `dc:coverage` |
 | Extent (3)            | ***Y***  | N          |                  | `dc:extent` |
 | Language              | ***Y***  | Y          | ISO 639-2        | `dc:language` |
