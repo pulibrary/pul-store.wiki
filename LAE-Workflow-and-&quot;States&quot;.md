@@ -27,10 +27,12 @@ Boxes contain folders (one-to-many). Order is not significant. There is a one-to
 #### Box States
 | Method            | Facet Value     | True when...                           |
 | ----------------- | --------------- | -------------------------------------- |
-| `#ready_to_ship?` | "Ready to Ship" | `full? && all(folders.has_prelim_md?)` |
-| `#shipped?`       | "Shipped"       | `#ready_to_ship? && !shipped_date.nil? && !tracking_number.is_nil?` |
-| `#received?`      | "Received"      | `#shipped? && !received_date.nil?` |
+| `#ready_to_ship?` | "Ready to Ship" | `full? && folders.all(f.has_prelim_md?)` |
+| `#shipped?`       | "Shipped"       | `all([#ready_to_ship?, !shipped_date.nil?, !tracking_number.is_nil?`]) |
+| `#received?`      | "Received"      | `all([#shipped?, !received_date.nil?])` |
 | `#error?`         | "Error"         | `!error_note.is_nil?` |
+
+> ***Implementation note:*** `#error?` should trump the implicit state, so always check that first.
 
 ### Folders
 
@@ -60,6 +62,8 @@ Only the properties related to workflow are discussed here. See the [LAE Descrip
 | `#error?`         | "Error"                | `!error_note.is_nil?` |
 | `#suppress?`      | "Suppressed"           | `suppress?` |
 
+> ***Implementation note:*** `#error?` should trump the implicit state, so always check that first.
+
 ### Hard Drives
 #### Hard Drive Properties
 | Name                  | Initial Value   | Type       | Cardnality  |
@@ -67,7 +71,7 @@ Only the properties related to workflow are discussed here. See the [LAE Descrip
 | `barcode`             | `nil`           | `Barcode`  | one-to-one  |
 | `current_box_barcode` | `nil`           | `Barcode`  | one-to-one  |
 
-> We may want to, for the sake of convenience, alias the box's `shipped_date`, `received_date` and maybe other properties here.
+> ***Implementation note:*** For the sake of convenience, we may want to alias the box's `shipped_date`, `received_date` and maybe other properties here.
 
 ------------
 Whiteboard from the initial planning meeting ([view full size](https://raw.github.com/wiki/pulibrary/pul-store/img/20131217_120538.jpg)):
