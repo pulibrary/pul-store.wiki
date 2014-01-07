@@ -2,7 +2,7 @@
 
 Images shall be arranged as follows on the hard drives:
 
-```bash
+```
 /
 ├── <box_barcode>.jhove.xml
 ├── <box_barcode>
