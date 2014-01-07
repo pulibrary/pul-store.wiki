@@ -1,0 +1,23 @@
+* Est. 8 pages per item
+* Color vs. greyscale via labels or folder colors (color = green sticker). Probably 50/50.
+* 400 DPI, Adobe 1998 color profile.
+* We make pdfs and jp2s, they send TIFFs only
+* They will provide OCR XML
+
+* We will unstaple, no document reconstruction
+* We say: "shoot as poster unless we say book" 
+ * Poster: open all the way, shoot front and back
+ * Book: front, two ups+ (open all the way, e.g. foldouts), back
+
+* David is forwarding email about image quality from 2011. Need to be less conservative with density, i.e. black and white point
+
+* We'll do a second pilot (1 box, to Crowley by 1 Feb) to deterimine:
+ * Average number of pages
+ * Does poster/book scanning approach work?
+ * How much color vs. greyscale
+ * To get OCR XML
+ * To get better image quality
+ * To get an idea timing on Crowley's side
+
+
+meghan@thecrowleycompany.com

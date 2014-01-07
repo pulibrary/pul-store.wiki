@@ -47,3 +47,22 @@ Notes:
  * `puli` : `http://princeton.edu/pulstore/items/`
  * `pult` : `http://princeton.edu/pulstore/texts/`
 
+### Initial Articles for English, Spanish, and Portuguese:
+
+These should be stripped from the front of titles for sort titles.
+
+|---|
+| a |
+| an |
+| the |
+| el |
+| la |
+| los |
+| las |
+| o |
+| os |
+| as |
+| um |
+| uns |
+| uma |
+| umas |
