@@ -27,9 +27,10 @@ Images shall be arranged as follows on the hard drives:
 There shall be no hidden files, e.g. OS X desktop store ("`.DS_Store`") or resource fork ("`._*`") files. Permissions should be set to `0755` for directories and `0644` for files.
 
 ## JHOVE
-The output from JHOVE serves two purposes: to provide a manifest of contents of the drive, and to prove the validity and well-formedness of each file.
+The output from JHOVE serves two purposes: to provide a manifest of contents of the drive, and to prove the validity and well-formedness of each file. In the JHOVE output every `mime` attribute should contain "image/tiff" and every `status` attribute should contain "valid". 
 
 JHOVE is available for [download from Sourceforge](http://sourceforge.net/projects/jhove/) and a [tutorial is available](http://jhove.sourceforge.net/using.html) from the [JHOVE project's page](http://jhove.sourceforge.net/). The deesired output can be achieved from the following command line:
+
 
 ```
 jhove -k \

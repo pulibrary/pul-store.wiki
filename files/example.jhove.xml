@@ -2,7 +2,6 @@
 <jhove xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://hul.harvard.edu/ois/xml/ns/jhove" xsi:schemaLocation="http://hul.harvard.edu/ois/xml/ns/jhove http://hul.harvard.edu/ois/xml/xsd/jhove/1.6/jhove.xsd" name="Jhove" release="1.11" date="2013-09-29">
  <date>2014-01-07T10:06:15-05:00</date>
  <audit home="/home/systems">
-  <file mime="application/octet-stream" status="valid" md5="fa8d2b40da5364c66b80892803006290">/mnt/libserv64/vol1/latin_american_ephemera/400DPI/.DS_Store</file>
   <file mime="image/tiff" status="valid" md5="0de9741b876837054afcd42d8c411a55">/mnt/libserv64/vol1/latin_american_ephemera/400DPI/32101075850550/0001.tif</file>
   <file mime="image/tiff" status="valid" md5="9c108591e78301469d67bf8f77e0f50f">/mnt/libserv64/vol1/latin_american_ephemera/400DPI/32101075850550/0002.tif</file>
   <file mime="image/tiff" status="valid" md5="06725730e6445be1cda4d6ec8619c170">/mnt/libserv64/vol1/latin_american_ephemera/400DPI/32101075850550/0003.tif</file>
@@ -446,98 +445,3 @@
   <file mime="image/tiff" status="valid" md5="ff47ec91a13dcd032c236832d87202c6">/mnt/libserv64/vol1/latin_american_ephemera/400DPI/32101075851392/0004.tif</file>
  </audit>
 </jhove>
-<!-- Summary by MIME type:
-application/octet-stream: 1 (1,0)
-image/tiff: 441 (441,0)
-Total: 442 (442,0)
--->
-<!-- Summary by directory:
-/mnt/libserv64/vol1/latin_american_ephemera/400DPI: 1 (1,0) + 0,0
-/mnt/libserv64/vol1/latin_american_ephemera/400DPI/32101075850550: 16 (16,0) + 0,0
-/mnt/libserv64/vol1/latin_american_ephemera/400DPI/32101075850568: 4 (4,0) + 0,0
-/mnt/libserv64/vol1/latin_american_ephemera/400DPI/32101075850576: 20 (20,0) + 0,0
-/mnt/libserv64/vol1/latin_american_ephemera/400DPI/32101075850584: 8 (8,0) + 0,0
-/mnt/libserv64/vol1/latin_american_ephemera/400DPI/32101075850592: 3 (3,0) + 0,0
-/mnt/libserv64/vol1/latin_american_ephemera/400DPI/32101075850600: 2 (2,0) + 0,0
-/mnt/libserv64/vol1/latin_american_ephemera/400DPI/32101075850618: 2 (2,0) + 0,0
-/mnt/libserv64/vol1/latin_american_ephemera/400DPI/32101075850626: 4 (4,0) + 0,0
-/mnt/libserv64/vol1/latin_american_ephemera/400DPI/32101075850634: 1 (1,0) + 0,0
-/mnt/libserv64/vol1/latin_american_ephemera/400DPI/32101075850642: 2 (2,0) + 0,0
-/mnt/libserv64/vol1/latin_american_ephemera/400DPI/32101075850659: 2 (2,0) + 0,0
-/mnt/libserv64/vol1/latin_american_ephemera/400DPI/32101075850667: 4 (4,0) + 0,0
-/mnt/libserv64/vol1/latin_american_ephemera/400DPI/32101075850675: 2 (2,0) + 0,0
-/mnt/libserv64/vol1/latin_american_ephemera/400DPI/32101075850683: 44 (44,0) + 0,0
-/mnt/libserv64/vol1/latin_american_ephemera/400DPI/32101075850691: 2 (2,0) + 0,0
-/mnt/libserv64/vol1/latin_american_ephemera/400DPI/32101075850709: 2 (2,0) + 0,0
-/mnt/libserv64/vol1/latin_american_ephemera/400DPI/32101075850717: 2 (2,0) + 0,0
-/mnt/libserv64/vol1/latin_american_ephemera/400DPI/32101075850725: 2 (2,0) + 0,0
-/mnt/libserv64/vol1/latin_american_ephemera/400DPI/32101075850733: 2 (2,0) + 0,0
-/mnt/libserv64/vol1/latin_american_ephemera/400DPI/32101075850741: 1 (1,0) + 0,0
-/mnt/libserv64/vol1/latin_american_ephemera/400DPI/32101075850758: 2 (2,0) + 0,0
-/mnt/libserv64/vol1/latin_american_ephemera/400DPI/32101075850766: 2 (2,0) + 0,0
-/mnt/libserv64/vol1/latin_american_ephemera/400DPI/32101075850774: 2 (2,0) + 0,0
-/mnt/libserv64/vol1/latin_american_ephemera/400DPI/32101075850782: 4 (4,0) + 0,0
-/mnt/libserv64/vol1/latin_american_ephemera/400DPI/32101075850790: 2 (2,0) + 0,0
-/mnt/libserv64/vol1/latin_american_ephemera/400DPI/32101075850808: 2 (2,0) + 0,0
-/mnt/libserv64/vol1/latin_american_ephemera/400DPI/32101075850816: 2 (2,0) + 0,0
-/mnt/libserv64/vol1/latin_american_ephemera/400DPI/32101075850824: 2 (2,0) + 0,0
-/mnt/libserv64/vol1/latin_american_ephemera/400DPI/32101075850832: 2 (2,0) + 0,0
-/mnt/libserv64/vol1/latin_american_ephemera/400DPI/32101075850840: 2 (2,0) + 0,0
-/mnt/libserv64/vol1/latin_american_ephemera/400DPI/32101075850857: 4 (4,0) + 0,0
-/mnt/libserv64/vol1/latin_american_ephemera/400DPI/32101075850865: 4 (4,0) + 0,0
-/mnt/libserv64/vol1/latin_american_ephemera/400DPI/32101075850873: 2 (2,0) + 0,0
-/mnt/libserv64/vol1/latin_american_ephemera/400DPI/32101075850881: 2 (2,0) + 0,0
-/mnt/libserv64/vol1/latin_american_ephemera/400DPI/32101075850899: 2 (2,0) + 0,0
-/mnt/libserv64/vol1/latin_american_ephemera/400DPI/32101075850907: 2 (2,0) + 0,0
-/mnt/libserv64/vol1/latin_american_ephemera/400DPI/32101075850915: 2 (2,0) + 0,0
-/mnt/libserv64/vol1/latin_american_ephemera/400DPI/32101075850923: 2 (2,0) + 0,0
-/mnt/libserv64/vol1/latin_american_ephemera/400DPI/32101075850931: 2 (2,0) + 0,0
-/mnt/libserv64/vol1/latin_american_ephemera/400DPI/32101075850949: 2 (2,0) + 0,0
-/mnt/libserv64/vol1/latin_american_ephemera/400DPI/32101075850956: 2 (2,0) + 0,0
-/mnt/libserv64/vol1/latin_american_ephemera/400DPI/32101075850964: 1 (1,0) + 0,0
-/mnt/libserv64/vol1/latin_american_ephemera/400DPI/32101075850972: 2 (2,0) + 0,0
-/mnt/libserv64/vol1/latin_american_ephemera/400DPI/32101075850980: 2 (2,0) + 0,0
-/mnt/libserv64/vol1/latin_american_ephemera/400DPI/32101075850998: 2 (2,0) + 0,0
-/mnt/libserv64/vol1/latin_american_ephemera/400DPI/32101075851004: 2 (2,0) + 0,0
-/mnt/libserv64/vol1/latin_american_ephemera/400DPI/32101075851012: 4 (4,0) + 0,0
-/mnt/libserv64/vol1/latin_american_ephemera/400DPI/32101075851020: 26 (26,0) + 0,0
-/mnt/libserv64/vol1/latin_american_ephemera/400DPI/32101075851038: 1 (1,0) + 0,0
-/mnt/libserv64/vol1/latin_american_ephemera/400DPI/32101075851046: 1 (1,0) + 0,0
-/mnt/libserv64/vol1/latin_american_ephemera/400DPI/32101075851053: 2 (2,0) + 0,0
-/mnt/libserv64/vol1/latin_american_ephemera/400DPI/32101075851061: 4 (4,0) + 0,0
-/mnt/libserv64/vol1/latin_american_ephemera/400DPI/32101075851079: 4 (4,0) + 0,0
-/mnt/libserv64/vol1/latin_american_ephemera/400DPI/32101075851087: 1 (1,0) + 0,0
-/mnt/libserv64/vol1/latin_american_ephemera/400DPI/32101075851095: 2 (2,0) + 0,0
-/mnt/libserv64/vol1/latin_american_ephemera/400DPI/32101075851103: 28 (28,0) + 0,0
-/mnt/libserv64/vol1/latin_american_ephemera/400DPI/32101075851111: 2 (2,0) + 0,0
-/mnt/libserv64/vol1/latin_american_ephemera/400DPI/32101075851129: 2 (2,0) + 0,0
-/mnt/libserv64/vol1/latin_american_ephemera/400DPI/32101075851137: 1 (1,0) + 0,0
-/mnt/libserv64/vol1/latin_american_ephemera/400DPI/32101075851145: 2 (2,0) + 0,0
-/mnt/libserv64/vol1/latin_american_ephemera/400DPI/32101075851152: 20 (20,0) + 0,0
-/mnt/libserv64/vol1/latin_american_ephemera/400DPI/32101075851160: 4 (4,0) + 0,0
-/mnt/libserv64/vol1/latin_american_ephemera/400DPI/32101075851178: 16 (16,0) + 0,0
-/mnt/libserv64/vol1/latin_american_ephemera/400DPI/32101075851186: 4 (4,0) + 0,0
-/mnt/libserv64/vol1/latin_american_ephemera/400DPI/32101075851194: 2 (2,0) + 0,0
-/mnt/libserv64/vol1/latin_american_ephemera/400DPI/32101075851202: 6 (6,0) + 0,0
-/mnt/libserv64/vol1/latin_american_ephemera/400DPI/32101075851210: 15 (15,0) + 0,0
-/mnt/libserv64/vol1/latin_american_ephemera/400DPI/32101075851228: 5 (5,0) + 0,0
-/mnt/libserv64/vol1/latin_american_ephemera/400DPI/32101075851236: 6 (6,0) + 0,0
-/mnt/libserv64/vol1/latin_american_ephemera/400DPI/32101075851244: 1 (1,0) + 0,0
-/mnt/libserv64/vol1/latin_american_ephemera/400DPI/32101075851251: 14 (14,0) + 0,0
-/mnt/libserv64/vol1/latin_american_ephemera/400DPI/32101075851269: 6 (6,0) + 0,0
-/mnt/libserv64/vol1/latin_american_ephemera/400DPI/32101075851277: 4 (4,0) + 0,0
-/mnt/libserv64/vol1/latin_american_ephemera/400DPI/32101075851285: 4 (4,0) + 0,0
-/mnt/libserv64/vol1/latin_american_ephemera/400DPI/32101075851293: 8 (8,0) + 0,0
-/mnt/libserv64/vol1/latin_american_ephemera/400DPI/32101075851301: 8 (8,0) + 0,0
-/mnt/libserv64/vol1/latin_american_ephemera/400DPI/32101075851319: 1 (1,0) + 0,0
-/mnt/libserv64/vol1/latin_american_ephemera/400DPI/32101075851327: 2 (2,0) + 0,0
-/mnt/libserv64/vol1/latin_american_ephemera/400DPI/32101075851335: 1 (1,0) + 0,0
-/mnt/libserv64/vol1/latin_american_ephemera/400DPI/32101075851343: 4 (4,0) + 0,0
-/mnt/libserv64/vol1/latin_american_ephemera/400DPI/32101075851350: 8 (8,0) + 0,0
-/mnt/libserv64/vol1/latin_american_ephemera/400DPI/32101075851368: 8 (8,0) + 0,0
-/mnt/libserv64/vol1/latin_american_ephemera/400DPI/32101075851376: 8 (8,0) + 0,0
-/mnt/libserv64/vol1/latin_american_ephemera/400DPI/32101075851384: 20 (20,0) + 0,0
-/mnt/libserv64/vol1/latin_american_ephemera/400DPI/32101075851392: 4 (4,0) + 0,0
-Total: 442 (442,0) + 0,0
--->
-<!-- Elapsed time: 0:05:35 -->
