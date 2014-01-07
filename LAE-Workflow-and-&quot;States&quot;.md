@@ -70,6 +70,12 @@ Only the properties related to workflow are discussed here. See the [LAE Descrip
 | --------------------- | --------------- | ---------- | ----------- |
 | `barcode`             | `nil`           | `Barcode`  | one-to-one  |
 | `current_box_barcode` | `nil`           | `Barcode`  | one-to-one  |
+| `state`               | "Free"          | `String`   | one         |
+
+#### Hard Drive State
+| Method            | Facet Value            | True when...  |
+| ----------------- | ---------------------- | ------------- |
+| `#is_free?`       | "Free" or "Full"       | `box.folders.all(f.production?)` |
 
 > ***Implementation note:*** For the sake of convenience, we may want to alias the box's `shipped_date`, `received_date` and maybe other properties here.
 
