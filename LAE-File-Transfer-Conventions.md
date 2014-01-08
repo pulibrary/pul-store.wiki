@@ -1,3 +1,8 @@
+## File Transport
+PUL will supply a hard drive with each physical box. Each hard drive will have a barcode that will be stored with the metadata about the box.
+
+The second pilot will give us a better idea about how large these drives need to be, but for now we will assume 1 TB, and that no more than four will be necessary. This should allow us ample time to get folder images into production before wiping a recycling a drive.
+
 ## Image Arrangement
 
 Images and OCR shall be arranged as follows on the hard drives:
