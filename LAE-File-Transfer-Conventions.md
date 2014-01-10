@@ -51,7 +51,7 @@ jhove -k \
   -c /opt/local/jhove/conf/jhove.conf \
   -h audit \
   -t /tmp \
-  -o /path/to/output.jhove.xml \
+  -o /path/to/image/root_dir.jhove.xml \
   /path/to/image/root_dir
 
 ```
