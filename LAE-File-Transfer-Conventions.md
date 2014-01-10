@@ -64,9 +64,9 @@ The output [looks something like this](https://raw.github.com/wiki/pulibrary/pul
 
  * We will unstaple, no document reconstruction required.
  * Scans will be at 400 DPI.
- * We will specify, by means of a "B" on the folder, whether the folder should be shot as Book or Poster:
-   * Poster (default): Open/Unfold all the way, shoot front and back. Always two resultant images.
-   * Book: Shoot the front cover, followed by one or more images of two facing pages (aka "two ups"), followed by the back cover.
+ * We will specify, by means of a "B" on the folder, whether the folder should be shot as **Book** or **Poster**, the latter being the default.
+   * **Poster** (default): Open/Unfold all the way, shoot front and back. There will always be two resultant images.
+   * **Book**: Shoot the front cover, followed by one or more images of two facing pages (aka "two ups"), followed by the back cover.
  * Images will be in greyscale unless otherwise specified. 
    * Folders that should be shot in color will have a green sticker on them.
    * Color images will have an Adobe 1998 color profile applied.
