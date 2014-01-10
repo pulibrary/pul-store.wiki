@@ -1,3 +1,3 @@
 -----
- * [Home](https://github.com/pulibrary/pul-store/wiki)
- * [Back to LAE Index](Latin-American-Ephemera-Project)
+ * [Wiki Home](https://github.com/pulibrary/pul-store/wiki)
+ * [LAE Wiki Index Page](Latin-American-Ephemera-Project)
