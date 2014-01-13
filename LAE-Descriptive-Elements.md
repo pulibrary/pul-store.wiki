@@ -50,7 +50,7 @@ Notes:
 ### Initial Articles for English, Spanish, and Portuguese:
 
 These should be stripped from the front of titles for sort titles.
-
+|article|
 |---|
 | a |
 | an |
