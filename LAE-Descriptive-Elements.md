@@ -50,19 +50,20 @@ Notes:
 ### Initial Articles for English, Spanish, and Portuguese:
 
 These should be stripped from the front of titles for sort titles.
-|article|
-|---|
-| a |
-| an |
-| the |
-| el |
-| la |
-| los |
-| las |
-| o |
-| os |
-| as |
-| um |
-| uns |
-| uma |
-| umas |
+
+| Article | Language |
+| ------- | -------- |
+| a       | eng      |
+| an      | eng      |
+| the     | eng      |
+| el      | spa      |
+| la      | spa      |
+| los     | spa      |
+| las     | spa      |
+| o       | por      |
+| os      | por      |
+| as      | por      |
+| um      | por      |
+| uns     | por      |
+| uma     | por      |
+| umas    | por      |
