@@ -27,8 +27,7 @@ Possibly stored in a separate provenance metadata stream
 | --------------------- | -------- | ---------- | ---------------- | ----------- |
 | Physical Location (7) | ***Y***  | N          |                  | TBD |
 | Type (6)              | ***Y***  | N          |                  | `dc:type`, Inherited from `ActiveFedora` |
-| Barcode               | ***Y***  | N          |                  | TBD |                
-| Box Barcode           | ***Y***  | N          |                  | TBD |                
+| Barcode               | ***Y***  | N          |                  | TBD |           
 | Passed QC             | ***Y***  | N          | (Boolean)        | TBD, default False|
 | Error Note            | ***N***  | N          |                  | TBD |
 | Suppressed            | ***Y***  | N          | (Boolean)        | TBD, default False |
