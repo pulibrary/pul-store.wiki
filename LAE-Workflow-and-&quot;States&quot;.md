@@ -58,7 +58,7 @@ Only the properties related to workflow are discussed here. See the [LAE Descrip
 | ----------------- | ---------------------- | -------------|
 | `#has_prelim_md?` | "Has Prelim. Metadata" | `!any([barcode.is_nil?, box_barcode.is_nil?, extent.is_nil?, genre.is_nil?]` |
 | `#has_core_md?`   | "Has Core Metadata"    | [See [LAE Descriptive Elements](LAE-Descriptive-Elements)] for conditions |
-| `#needs_qc?       | "Needs QC"             | `#has_core_metadata && !pages.empty? && all(pages.valid?)` |
+| `#needs_qc?`      | "Needs QC"             | `#has_core_metadata && !pages.empty? && all(pages.valid?)` |
 | `#production?`    | "Production"           | `all([#needs_qc?, passed_qc?, !suppress?, !#error])` |
 | `#error?`         | "Error"                | `!error_note.is_nil?` |
 | `#suppress?`      | "Suppressed"           | `suppress?` |
