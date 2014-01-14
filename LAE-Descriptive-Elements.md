@@ -5,6 +5,7 @@
 | Label                 | Required | Repeatable | Vocabulary       | RDF Mapping |
 | --------------------- | -------- | ---------- | ---------------- | ----------- |
 | Creator/Contributor   | N        | Y          |                  | TBD. Dublin Core or MARC Relators |
+| Publisher             | N        | Y          |                  | `dc:publisher` |
 | Title                 | ***Y***  | N          |                  | `dc:title`, Inherited from `Item` |
 | Sort Title (1)        | ***Y***  | N          |                  | `puli:sortTitle`, Inherited from `Item` |
 | Alt. Title            | N        | Y          |                  | `dc:alternative` |
