@@ -22,6 +22,7 @@ Boxes contain folders (one-to-many). Order is not significant. There is a one-to
 | `folders`            | `[]`          | `Folder`   | one-to-many |
 | `error_note`         | `nil`         | `String`   | zero-or-one |
 | `state`              | "New"         | `String`   | zero-or-one |
+| `physical_location`  | [set as constant] | `String` | one       |
 
 #### Box States
 | Method            | Facet Value     | True when...                           |
