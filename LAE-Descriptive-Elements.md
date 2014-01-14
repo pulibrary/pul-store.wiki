@@ -25,7 +25,6 @@ Possibly stored in a separate provenance metadata stream
 
 | Label                 | Required | Repeatable | Vocabulary       | RDF Mapping |
 | --------------------- | -------- | ---------- | ---------------- | ----------- |
-| Physical Location (7) | ***Y***  | N          |                  | TBD |
 | Type (6)              | ***Y***  | N          |                  | `dc:type`, Inherited from `ActiveFedora` |
 | Barcode               | ***Y***  | N          |                  | TBD |           
 | Passed QC             | ***Y***  | N          | (Boolean)        | TBD, default False|
