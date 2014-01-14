@@ -27,10 +27,13 @@ Boxes contain folders (one-to-many). Order is not significant. There is a one-to
 #### Box States
 | Method            | Facet Value     | True when...                           |
 | ----------------- | --------------- | -------------------------------------- |
+| `[default]`       | "New"           | `!error_note.is_nil?` |
 | `#ready_to_ship?` | "Ready to Ship" | `full? && folders.all(f.has_prelim_md?)` |
 | `#shipped?`       | "Shipped"       | `all([#ready_to_ship?, !shipped_date.nil?, !tracking_number.is_nil?`]) |
 | `#received?`      | "Received"      | `all([#shipped?, !received_date.nil?])` |
 | `#error?`         | "Error"         | `!error_note.is_nil?` |
+| `#all_in_production?` | "All in Prodution" | `received? && folders.all(f.in_production?)` |
+
 
 > ***Implementation note:*** `#error?` should trump the implicit state, so always check that first.
 
