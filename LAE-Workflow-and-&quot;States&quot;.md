@@ -15,7 +15,6 @@ Boxes contain folders (one-to-many). Order is not significant. There is a one-to
 | Name                 | Initial Value | Type       | Cardnality  |
 | -------------------- | ------------- | ---------- | ----------- |
 | `barcode`            | `nil`         | `Barcode`  | one-to-one  |
-| `hard_drive_barcode` | `nil`         | `Barcode`  | one-to-one  |
 | `full?`              | `False`       | `Boolean`  | one         |
 | `tracking_number`    | `nil`         | `String`   | zero-or-one |
 | `shipped_date`       | `nil`         | `DateTime` | zero-or-one |
@@ -47,7 +46,6 @@ Only the properties related to workflow are discussed here. See the [LAE Descrip
 | Name           | Initial Value | Type      | Cardnality   |
 | -------------- | ------------- | --------- | ------------ |
 | `barcode`      | `nil`         | `Barcode` | one-to-one   |
-| `box_barcode`  | `nil`         | `Barcode` | one-to-one   |
 | `box`          | `nil`         | `Box`     | many-to-one  |
 | `pages`        | `[]`          | `Page`    | one-to-many  |
 | `passed_qc?`   | `False`       | `Boolean` | one          |
