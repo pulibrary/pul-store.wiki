@@ -4,20 +4,20 @@
 
 | Label                 | Required | Repeatable | Vocabulary       | RDF Mapping |
 | --------------------- | -------- | ---------- | ---------------- | ----------- |
-| Creator/Contributor   | N        | Y          |                  | `dc:creator`/`dc:ontributor`, Inherited from `Item` |
-| Publisher             | N        | Y          |                  | `dc:publisher` |
-| Title                 | ***Y***  | N          |                  | `dc:title`, Inherited from `Item` |
-| Sort Title (1)        | ***Y***  | N          |                  | `puli:sortTitle`, Inherited from `Item` |
 | Alt. Title            | N        | Y          |                  | `dc:alternative` |
+| Creator/Contributor   | N        | Y          |                  | `dc:creator`/`dc:ontributor`, Inherited from `Item` |
 | Date Created (2)      | ***Y***  | N          | ISO 8601         | `dc:created`, Inherited from `Item` |
-| Subject               | ***Y***  | Y          | LAE Vocab        | `dc:subject` |
+| Description           | N        | N          |                  | `dc:description` |
+| Extent (3)            | ***Y***  | N          |                  | `dc:extent` |
 | Genre (3)             | ***Y***  | N          | Subset of LC G/F | `dc:format` (??) |
 | Geographic (4)        | ***Y***  | Y          | ISO 3166         | `dc:coverage` |
-| Extent (3)            | ***Y***  | N          |                  | `dc:extent` |
 | Language              | ***Y***  | Y          | ISO 639-2        | `dc:language` |
+| Publisher             | N        | Y          |                  | `dc:publisher` |
 | Rights (5)            | ***Y***  | N          |                  | `dc:rights` |
 | Series                | N        | Y          |                  | `pult:isPartOfSeries` |
-| Description           | N        | N          |                  | `dc:description` |
+| Sort Title (1)        | ***Y***  | N          |                  | `puli:sortTitle`, Inherited from `Item` |
+| Subject               | ***Y***  | Y          | LAE Vocab        | `dc:subject` |
+| Title                 | ***Y***  | N          |                  | `dc:title`, Inherited from `Item` |
 
 ### Folder System Properties
 
