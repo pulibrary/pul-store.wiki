@@ -39,7 +39,7 @@ Notes:
  4. They will supply a mapping of ISO to LC geographic names so that we can build LCSH from Subject and Geographic.
  5. Rights will be a boilerplate string, with an option to edit
  6. System supplied, will always be the name of the Model (i.e. Folder or Box).
- 7. Just the ReCAP location code. This + the box barcode + the folder barcode will enable calling the item back.
+
 
 ### Namespaces:
  * `dc` : `http://purl.org/dc/terms/`
