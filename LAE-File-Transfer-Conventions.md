@@ -9,11 +9,11 @@ Images and OCR shall be arranged as follows on the hard drives:
 
 ```
 /
-├── <box_barcode>.jhove.xml
-├── <box_barcode>
-│   ├── <folder_barcode>
-│   │   ├── 0001.tif
-│   │   ├── 0001.xml
+├── <box_barcode>.jhove.xml  <---- FILE
+├── <box_barcode>  <---- DIRECTORY
+│   ├── <folder_barcode>  <---- DIRECTORY
+│   │   ├── 0001.tif  <---- FILE
+│   │   ├── 0001.xml  <---- FILE OCR
 │   │   ├── 0002.tif
 │   │   ├── 0002.xml
 │   │   ├── 0003.tif
