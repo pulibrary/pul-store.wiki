@@ -1,0 +1,29 @@
+Goal: Validate, transfer and match images with LAE objects
+
+Interface
+---------
+Input: rake:{task} {-i? path_to_barcode_dir} {-o? log}
+> Can rake take flags or just positional args? If latter, just use stdout and pipe.
+> Should the log go into the repo?
+
+Implementation Flow 
+-------------------
+ 1. Check the manifest:
+     0. Make manifest a hash
+     1. Make sure box exists in repo (fail and exit if not)
+     2. Do all paths exist (box AND folder) on the drive?
+         * Is there anything on the drive that isn't in the hash? Does it matter? Log it anyway.
+     3. Check same number of OCR files as images? (log problems to stderr, mark not to ingest)
+     4. Make sure manifest says all are well-formed/valid (log problems to stderr, mark not to ingest)
+ 2. For each folder that is not well-formed, subdir by subdir:
+     1. Make sure folder exists in repo (log to stderr, move on to next folder)
+     2. Ingest TIFFs and OCR into repo:
+         1. Check if exists, in case of a restart, or whatever
+         2. Move each image to staging area. Run FITS and see if we agree on w-f/valid/checksums
+             * If we don't agree but source was allegedly well-formed and valid, try once more, otherwise, take out of staging, log to stderr, add to error_note for Folder (be sure to include image #)
+         3. Make derivatives and get them on the image server
+     3. After everything in the subdir has been attempted:
+         1. Check same number pages w/ folder as unique filenames (w/o ext) in dir. log errors to stderr and to f.error_note
+         2. Log success to stdout
+     4. If anything went wrong with, copy log info/errors to :error_note attribute of folder
+ 3. Add JHOVE manifest to Box. If anything went wrong add list of problem folders with errors to box's error_note.
