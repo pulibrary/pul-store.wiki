@@ -2,9 +2,15 @@ Goal: Validate, transfer and match images with LAE objects
 
 Interface
 ---------
-Input: `rake:{task} {-i? path_to_barcode_dir} {-o? log}`
-> * Can rake take flags or just positional args? If latter, just use stdout and pipe.  
-> * Should the log go into the repo?
+From the root directory of the application:
+
+`bin/lae_ingest.sh <path_to_jhove_audit/BARCODE.jhos.xml>`
+
+Start a worker:
+
+`BACKGROUND=yes QUEUE=* rake environment resque:work`
+
+Logs go to `~/lae_ingest_logs`
 
 ### Notes
  * The JHOVE output is the "manifest".
