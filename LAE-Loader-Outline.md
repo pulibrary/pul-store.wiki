@@ -18,4 +18,4 @@ Logs go to `~/lae_ingest_logs`
 
 Implementation Flow 
 -------------------
-See [lib/tasks/lae.rake])(https://github.com/pulibrary/pul-store/blob/development/lib/tasks/lae.rake#L59-L81)
+See [lib/tasks/lae.rake](https://github.com/pulibrary/pul-store/blob/development/lib/tasks/lae.rake#L59-L81)
