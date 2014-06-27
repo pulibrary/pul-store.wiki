@@ -1,6 +1,9 @@
 ## Running a job with two workers
+
+
 1. Kill all existing workers - See Below
-2. Run the following
+2. Note the location of the $JHOVE_FILE you wish to ingest.
+3. Run the following:
 ```
 cd /opt/pul-store/current/bin
 BACKGROUND=yes QUEUE=* ./bundle exec rake environment resque:work >> ../log/resque.log 2>> ../log/resque.log
