@@ -1,4 +1,3 @@
-
 ## Running a job with two workers
 
 1. Kill all existing workers - See Below
@@ -12,7 +11,9 @@ BACKGROUND=yes QUEUE=* ./bundle exec rake environment resque:work >> ../log/resq
 You can find the ingest and resque logs in /opt/pul-store/current/log
 
 ## Starting Workers
-To Start a single worker listening for any queue
+
+To Start a single worker listening for any queue:
+
 ```
 cd /opt/pul-store/current/bin
 BACKGROUND=yes QUEUE=* ./bundle exec rake environment resque:work >> ../log/resque.log 2>> ../log/resque.log
@@ -47,25 +48,26 @@ As the systems user:
 
  1. Rsync the contents of the drive to the `to_ingest` directory in the pul-store home directory over ssh (ssh key has been set up). e.g.:
 
-```
-rsync -avz -e "ssh -o StrictHostKeyChecking=no -o UserKnownHostsFile=/dev/null" --progress "/media/My Passport/" pul-store@pulstoredemo:~/to_ingest
-```
+   ```
+   $ rsync -avz -e "ssh -o StrictHostKeyChecking=no -o UserKnownHostsFile=/dev/null" --progress "/media/My       Passport/" pul-store@pulstoredemo:~/to_ingest
+   ```
  
  2. ssh into the server
 
-```
-$ ssh pulstoredemo
-```
+   ```
+   $ ssh pulstoredemo
+   ```
 
  3. Assuming workers are running, start the task in the background
 
-```
-/opt/pul-store/current/bin/bundle exec rake lae:ingest_box[$PATH_TO_JHOVE_AUDIT] &
-```
+   ```
+   /opt/pul-store/current/bin/bundle exec rake lae:ingest_box[$PATH_TO_JHOVE_AUDIT] &
+   ```
 
  4. Tail the log for a bit to make sure all is well:
 
-```
-$ tail -f /opt/pul-store/current/log/lae_ingestYYYY-MM-DD.log
-```
+   ```
+   $ tail -f /opt/pul-store/current/log/lae_ingestYYYY-MM-DD.log
+   ```
 
+ 5. When the jobs have finished, check the log for errors and report as necessary.
