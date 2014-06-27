@@ -49,7 +49,7 @@ As the systems user:
  1. Rsync the contents of the drive to the `to_ingest` directory in the pul-store home directory over ssh (ssh key has been set up). e.g.:
 
    ```
-   $ rsync -avz -e "ssh -o StrictHostKeyChecking=no -o UserKnownHostsFile=/dev/null" --progress "/media/My       Passport/" pul-store@pulstoredemo:~/to_ingest
+   $ rsync -avz -e "ssh -o StrictHostKeyChecking=no -o UserKnownHostsFile=/dev/null" --progress "/media/My Passport/" pul-store@pulstoredemo:~/to_ingest
    ```
  
  2. ssh into the server
