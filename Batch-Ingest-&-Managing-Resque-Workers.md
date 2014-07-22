@@ -1,38 +1,22 @@
-## Running a job with two workers
-
-1. Kill all existing workers - See Below
-2. Note the location of the $JHOVE_FILE you wish to ingest.
-3. Run the following:
-```
-cd /opt/pul-store/current/bin
-BACKGROUND=yes QUEUE=* ./bundle exec rake environment resque:work >> ../log/resque.log 2>> ../log/resque.log
-./bundle exec rake lae:ingest_box[$JHOVE_FILE] &
-```
-You can find the ingest and resque logs in /opt/pul-store/current/log
-
 ## Starting Workers
 
 To Start a single worker listening for any queue:
 
-```
-cd /opt/pul-store/current/bin
-BACKGROUND=yes QUEUE=* ./bundle exec rake environment resque:work >> ../log/resque.log 2>> ../log/resque.log
+```bash
+ $ cd /opt/pul-store/current/bin
+ $ BACKGROUND=yes QUEUE=* /opt/pul-store/current/bin/bundle exec rake environment resque:work >> ../log/resque.log 2>> ../log/resque.log
 ```
 
-To start multiple workers, change `resque:work` to `resque:workers` and add `COUNT`, e.g.:
-
-```
-COUNT=2 BACKGROUND=yes QUEUE=* ./bundle exec rake environment resque:workers >> ../log/resque.log 2>> ../log/resque.log
-```
 ## Killing Workers
-To have a worker killed gracefully do the following
-```
-kill -s QUIT pid
+To have a worker killed gracefully do the following:
+
+```bash
+$ kill -s QUIT pid
 ```
 
 All workers should killed and restarted before a job run. This command will show you all the PIDs of active resque workers
 
-```
+```bash
 $ ps -aef | grep "resque"
 1002     18426 15652  0 12:12 pts/2    00:00:00 grep --color=auto resque
 1002     24617     1  0 Jun26 ?        00:00:11 resque-1.25.2: Waiting for *                                                 
@@ -48,26 +32,30 @@ As the systems user:
 
  1. Rsync the contents of the drive to the `to_ingest` directory in the pul-store home directory over ssh (ssh key has been set up). e.g.:
 
-   ```
+   ```bash
    $ rsync -avz -e "ssh -o StrictHostKeyChecking=no -o UserKnownHostsFile=/dev/null" --progress "/media/My Passport/" pul-store@pulstoredemo:~/to_ingest
    ```
  
  2. ssh into the server
 
-   ```
+   ```bash
    $ ssh pulstoredemo
    ```
 
- 3. Assuming workers are running, start the task in the background
+ 3. Verify the contents of the directory (this will take quite a while):
 
-   ```
-   /opt/pul-store/current/bin/bundle exec rake lae:ingest_box[$PATH_TO_JHOVE_AUDIT] &
+    ```bash
+    $ /opt/pul-store/current/bin/bundle exec rake lae:verify_drive[$PATH_TO_JHOVE_AUDIT]
+    ```
+
+    Assuming all is well, there will be a new file called `$BARCODE.jobs.yml` in the same directory as the audit (if not, examine standard output for why). So....
+
+ 4. Assuming workers are running, start the ingest jobs task in the background
+
+   ```bash
+   /opt/pul-store/current/bin/bundle exec rake lae:ingest_drive[$PATH_TO_BARCODE.jobs.yml] &
    ```
 
- 4. Tail the log for a bit to make sure all is well:
+ 5. Check http://pulstore.princeton.edu/resque and make sure jobs are piling up--if not check the logs in `/opt/pul-store/current/log`
 
-   ```
-   $ tail -f /opt/pul-store/current/log/lae_ingestYYYY-MM-DD.log
-   ```
-
- 5. When the jobs have finished, check the log for errors and report as necessary.
+ 6. When the jobs have finished, check the log for errors and report as necessary.
