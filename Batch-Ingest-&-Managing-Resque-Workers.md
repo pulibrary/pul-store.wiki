@@ -16,18 +16,18 @@ $ kill -s QUIT pid
 
 All workers should killed and restarted before a job run. This command will show you all the PIDs of active resque workers
 
-Note that there may be stale workers (they don't show up when grepping through processes, but do in the Resque Web UI). You can unregister these in the Rails console like this:
-
-```ruby
-Resque.workers.each {|w| w.unregister_worker}
-```
-
 ```bash
 $ ps -aef | grep "resque"
 1002     18426 15652  0 12:12 pts/2    00:00:00 grep --color=auto resque
 1002     24617     1  0 Jun26 ?        00:00:11 resque-1.25.2: Waiting for *                                                 
 1002     24668     1  0 Jun25 ?        00:01:02 resque-1.25.2: Waiting for *                                                 
 1002     24761     1  0 Jun26 ?        00:00:10 resque-1.25.2: Waiting for * 
+```
+
+Note that there may be stale workers (they don't show up when grepping through processes, but do in the Resque Web UI). You can unregister these in the Rails console like this:
+
+```ruby
+Resque.workers.each {|w| w.unregister_worker}
 ```
 
 ## Basic Ingest Workflow from the `proc` Machines
