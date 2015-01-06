@@ -4,7 +4,7 @@ To Start a single worker listening for any queue:
 
 ```bash
  $ cd /opt/pul-store/current/bin
- $ BACKGROUND=yes QUEUE=* /opt/pul-store/current/bin/bundle exec rake environment resque:work >> ../log/resque.log 2>> ../log/resque.log
+ $ BACKGROUND=yes QUEUE=* ./bundle exec rake environment resque:work >> ../log/resque.log 2>> ../log/resque.log
 ```
 
 ## Killing Workers
