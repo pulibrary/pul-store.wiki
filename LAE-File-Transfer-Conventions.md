@@ -1,8 +1,6 @@
 ## File Transport
 PUL will supply a hard drive with each physical box. Each hard drive will have a barcode (different from the  box) that will be stored with the metadata about the box.
 
-The second pilot will give us a better idea about how large these drives need to be, but for now we will assume 1 TB, and that no more than four will be necessary. This should allow us ample time to get folder images into production before wiping and recycling a drive.
-
 ## Image Arrangement
 
 Images and OCR shall be arranged as follows on the hard drives:
@@ -42,7 +40,7 @@ Images and OCR shall be arranged as follows on the hard drives:
 There shall be no hidden files, e.g. OS X desktop store ("`.DS_Store`") or resource fork ("`._*`") files. Permissions should be set to `0755` for directories and `0644` for files.
 
 ## JHOVE
-The output from JHOVE serves two purposes: to provide a manifest of contents of the drive, and to prove the validity and well-formedness of each file. In the JHOVE output every `mime` attribute should contain "image/tiff" and every `status` attribute should contain "valid". Ideally, the vendor will check this before returning the materials, thus limiting the need for re-processing images or, worse, re-shooting materials after they have been returned.
+The output from JHOVE serves two purposes: to provide a manifest of contents of the drive, and to prove the validity and well-formedness of each file. In the JHOVE output, for each TIFF file the value of `mime` attribute must be "image/tiff" and the value of the `status` attribute must be "valid". For each OCR file the value of `mime` attribute must be "text/xml" and the value of the `status` attribute must be "well-formed" (or "valid" if an XML schema is attached). Ideally, the vendor will check this before returning the materials, thus limiting the need for re-processing images or, worse, re-shooting materials after they have been returned.
 
 JHOVE is available for [download from Sourceforge](http://sourceforge.net/projects/jhove/) and a [tutorial is available](http://jhove.sourceforge.net/using.html) from the [JHOVE project's page](http://jhove.sourceforge.net/). On Unix and Unix-like systems the desired output can be achieved from the following command line:
 
