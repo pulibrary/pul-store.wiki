@@ -61,7 +61,7 @@ As the systems user:
 
    ```bash
    $ cd /opt/pul-store/current/bin/
-   $ ./bundle exec rake lae:ingest_drive[$PATH_TO_BARCODE.jobs.yml] &
+   $ ./bundle exec rake lae:ingest_drive[$PATH_TO_BARCODE.jobs.yml]
    ```
 
  5. Check http://pulstore.princeton.edu/resque and make sure jobs are piling up--if not check the logs in `/opt/pul-store/current/log`
