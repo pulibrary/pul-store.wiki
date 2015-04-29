@@ -51,7 +51,8 @@ As the systems user:
  3. Verify the contents of the directory (this will take quite a while):
 
     ```bash
-    $ /opt/pul-store/current/bin/bundle exec rake lae:verify_drive[$PATH_TO_JHOVE_AUDIT]
+    $ cd /opt/pul-store/current/bin/
+    $ ./bundle exec rake lae:verify_drive[$PATH_TO_JHOVE_AUDIT]
     ```
 
     Assuming all is well, there will be a new file called `$BARCODE.jobs.yml` in the same directory as the audit (if not, examine standard output for why). So....
@@ -59,7 +60,8 @@ As the systems user:
  4. Assuming workers are running, start the ingest jobs task in the background
 
    ```bash
-   /opt/pul-store/current/bin/bundle exec rake lae:ingest_drive[$PATH_TO_BARCODE.jobs.yml] &
+   $ cd /opt/pul-store/current/bin/
+   $ ./bundle exec rake lae:ingest_drive[$PATH_TO_BARCODE.jobs.yml] &
    ```
 
  5. Check http://pulstore.princeton.edu/resque and make sure jobs are piling up--if not check the logs in `/opt/pul-store/current/log`
